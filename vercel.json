@@ -1,4 +1,9 @@
 {
+  "redirects": [
+    {"source":"/bch/test/pearls","destination":"https://brokenbaypearlfarm.com.au/","permanent":false},
+    {"source":"/bch/test/alpacas","destination":"https://www.irislodgealpacas.com/","permanent":false},
+    {"source":"/bch/test/glenworth","destination":"https://glenworth.com.au/","permanent":false}
+  ],
   "rewrites": [
     { "source": "/beachcomber-hotel-and-resort/assets/:path*", "destination": "/assets/:path*" },
     { "source": "/beachcomber-hotel-and-resort/favicon.png", "destination": "/favicon.png" },
