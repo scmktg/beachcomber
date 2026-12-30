@@ -1,5 +1,13 @@
 {
   "redirects": [
+    {"source":"/bch/reptile","destination":"https://www.reptilepark.com.au/book-your-visit","permanent":false},
+    {"source":"/bch/pearls","destination":"https://brokenbaypearlfarm.com.au/","permanent":false},
+    {"source":"/bch/chocolate","destination":"https://chocolatefactorygosford.com.au/","permanent":false},
+    {"source":"/bch/aero","destination":"https://ccac.com.au/joy-flights-and-experiences/","permanent":false},
+    {"source":"/bch/glenworth","destination":"https://glenworth.com.au/horse-riding/","permanent":false},
+    {"source":"/bch/alpacas","destination":"https://www.irislodgealpacas.com/","permanent":false},
+    {"source":"/bch/treetops","destination":"https://treetopsadventure.com.au/location/nsw-central-coast/","permanent":false},
+    {"source":"/bch/trinity","destination":"https://8attrinitypoint.com.au/","permanent":false},
     {"source":"/bch/test/pearls","destination":"https://brokenbaypearlfarm.com.au/","permanent":false},
     {"source":"/bch/test/alpacas","destination":"https://www.irislodgealpacas.com/","permanent":false},
     {"source":"/bch/test/glenworth","destination":"https://glenworth.com.au/","permanent":false}
